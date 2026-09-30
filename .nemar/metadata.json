@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG: Probabilistic Learning with Affective Feedback: Exp #2",
-  "description": "This dataset comprises EEG recordings from 25 college-age participants performing a reinforcement learning task with affective feedback. Collected in 2019 at the University of New Mexico's Clinical Research Center Lab, the data were acquired to investigate the sensitivity of the reward positivity (RewP) component to affective liking during probabilistic learning. This represents Experiment #2 of a study examining neural correlates of reward processing and emotional valuation in decision-making. This is a re-hosted version of OpenNeuro dataset ds003753.",
-  "methods_description": "EEG data were collected from 25 college-age participants performing a reinforcement learning task with affective feedback. Data acquisition occurred circa 2019 at the Clinical Research Center Lab (CRCL) at the University of New Mexico. Participants completed a probabilistic learning task designed to elicit reward positivity (RewP) components in response to affective feedback.",
+  "description": "EEG recordings from 25 college-age participants performing a probabilistic reinforcement learning task with affective feedback (Experiment 2). The dataset was collected to examine how the Reward Positivity (RewP) event-related potential is sensitive to affective liking of feedback stimuli. Data were acquired circa 2019 at the University of New Mexico.",
+  "methods_description": "Participants (N=25, college age) performed a reinforcement learning task with affective feedback while EEG was recorded in the CRCL at the University of New Mexico circa 2019.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -19,19 +19,16 @@
       "term": "reinforcement learning"
     },
     {
-      "term": "probabilistic learning"
-    },
-    {
-      "term": "reward processing"
-    },
-    {
-      "term": "reward positivity"
+      "term": "Reward Positivity"
     },
     {
       "term": "affective feedback"
     },
     {
-      "term": "decision-making"
+      "term": "probabilistic learning"
+    },
+    {
+      "term": "event-related potentials"
     }
   ],
   "related_identifiers": [
@@ -44,11 +41,6 @@
       "identifier": "10.18112/openneuro.ds003753.v1.1.0",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "10.1007/s13415-021-00927-4",
-      "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://nemar.org/dataset/on003753",
@@ -67,7 +59,7 @@
     "eeg"
   ],
   "sizes": [
-    "5.0 GB (479 files)"
+    "4.62 GB (479 files)"
   ],
   "formats": [
     ".JPG",
